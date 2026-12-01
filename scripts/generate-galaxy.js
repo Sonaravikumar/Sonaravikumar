@@ -1,4 +1,3 @@
-
 const fs = require("fs");
 const path = require("path");
 
@@ -9,16 +8,23 @@ if (!TOKEN || !USERNAME) {
     throw new Error("GH_TOKEN and GITHUB_USER are required");
 }
 
+// Years to show in the galaxy (one GraphQL request per year)
+const YEARS = [2025, 2026];
+
 const OUTPUT_DIR = path.join(__dirname, "..", "assets");
-const OUTPUT_FILE = path.join(
-    OUTPUT_DIR,
-    "contribution-galaxy.svg"
-);
+const OUTPUT_FILE = path.join(OUTPUT_DIR, "contribution-galaxy.svg");
 
 const WIDTH = 1200;
 const HEIGHT = 460;
 
-async function fetchContributions() {
+// Color palettes per year (low -> high intensity)
+const PALETTES = {
+    2025: ["#253c83", "#3478ed", "#00d9ff", "#38bdf8", "#7dd3fc"], // cool blues
+    2026: ["#4c1d95", "#8b5cf6", "#c084fc", "#e879f9", "#f0abfc"]  // purples
+};
+const DEFAULT_PALETTE = PALETTES[2026];
+
+async function fetchYear(year) {
     const query = `
         query($username: String!, $from: DateTime!, $to: DateTime!) {
             user(login: $username) {
@@ -37,28 +43,27 @@ async function fetchContributions() {
         }
     `;
 
-    const to = new Date();
-    const from = new Date(to);
-    from.setUTCDate(from.getUTCDate() - 364);
+    const from = new Date(Date.UTC(year, 0, 1, 0, 0, 0));
+    const endOfYear = new Date(Date.UTC(year, 11, 31, 23, 59, 59));
+    const now = new Date();
+    // Never request the future: cap "to" at now for the current year
+    const to = endOfYear > now ? now : endOfYear;
 
-    const response = await fetch(
-        "https://api.github.com/graphql",
-        {
-            method: "POST",
-            headers: {
-                Authorization: `Bearer ${TOKEN}`,
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify({
-                query,
-                variables: {
-                    username: USERNAME,
-                    from: from.toISOString(),
-                    to: to.toISOString()
-                }
-            })
-        }
-    );
+    const response = await fetch("https://api.github.com/graphql", {
+        method: "POST",
+        headers: {
+            Authorization: `Bearer ${TOKEN}`,
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            query,
+            variables: {
+                username: USERNAME,
+                from: from.toISOString(),
+                to: to.toISOString()
+            }
+        })
+    });
 
     if (!response.ok) {
         throw new Error(
@@ -69,27 +74,40 @@ async function fetchContributions() {
     const result = await response.json();
 
     if (result.errors?.length) {
-        throw new Error(
-            result.errors.map(e => e.message).join("; ")
-        );
+        throw new Error(result.errors.map(e => e.message).join("; "));
     }
 
     const calendar =
-        result.data?.user?.contributionsCollection
-            ?.contributionCalendar;
+        result.data?.user?.contributionsCollection?.contributionCalendar;
 
     if (!calendar) {
-        throw new Error("Could not retrieve contribution calendar");
+        throw new Error(`Could not retrieve contribution calendar for ${year}`);
     }
 
-    const days = calendar.weeks.flatMap(week =>
-        week.contributionDays
+    // Weeks can spill into adjacent years, so keep only this year's days
+    return calendar.weeks
+        .flatMap(week => week.contributionDays)
+        .filter(day => day.date.startsWith(String(year)));
+}
+
+async function fetchContributions() {
+    const allDays = [];
+
+    for (const year of YEARS) {
+        const days = await fetchYear(year);
+        console.log(`  ${year}: ${days.length} days`);
+        allDays.push(...days);
+    }
+
+    // De-duplicate by date and sort chronologically
+    const byDate = new Map(allDays.map(d => [d.date, d]));
+    const days = [...byDate.values()].sort((a, b) =>
+        a.date.localeCompare(b.date)
     );
 
-    return {
-        days,
-        total: calendar.totalContributions
-    };
+    const total = days.reduce((sum, d) => sum + d.contributionCount, 0);
+
+    return { days, total };
 }
 
 function random(seed) {
@@ -128,8 +146,9 @@ function createGalaxy(days, total) {
     days.forEach((day, index) => {
         const progress = index / Math.max(1, days.length - 1);
 
+        // More turns because there are ~2x as many days
         const angle =
-            progress * Math.PI * 12 +
+            progress * Math.PI * 20 +
             (rand() - 0.5) * 0.35;
 
         const radius =
@@ -156,16 +175,11 @@ function createGalaxy(days, total) {
 
         const starSize =
             count === 0
-                ? 0.7
-                : 1.1 + intensity * 4.5;
+                ? 0.6
+                : 1.0 + intensity * 4;
 
-        const colors = [
-            "#253c83",
-            "#3478ed",
-            "#00d9ff",
-            "#8b5cf6",
-            "#c084fc"
-        ];
+        const year = day.date.slice(0, 4);
+        const colors = PALETTES[year] || DEFAULT_PALETTE;
 
         const colorIndex = Math.min(
             colors.length - 1,
@@ -188,10 +202,7 @@ function createGalaxy(days, total) {
                 fill="${color}"
                 opacity="${opacity.toFixed(2)}"
             >
-                <title>
-                    ${escapeXml(day.date)}:
-                    ${count} contributions
-                </title>
+                <title>${escapeXml(day.date)}: ${count} contributions</title>
             </circle>
         `);
 
@@ -246,6 +257,10 @@ function createGalaxy(days, total) {
             />
         `);
     });
+
+    const yearLabel = YEARS.length > 1
+        ? `${YEARS[0]} – ${YEARS[YEARS.length - 1]}`
+        : String(YEARS[0]);
 
     return `
     <svg
@@ -360,7 +375,7 @@ function createGalaxy(days, total) {
             fill="#8ca6d8"
             text-anchor="end"
         >
-            TOTAL CONTRIBUTIONS · LAST YEAR
+            TOTAL CONTRIBUTIONS · ${escapeXml(yearLabel)}
         </text>
 
         <!-- Footer -->
