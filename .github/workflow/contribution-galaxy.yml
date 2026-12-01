@@ -25,8 +25,8 @@ jobs:
 
       - name: Generate Contribution Galaxy
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          GITHUB_USER: Sonaravikumar
         run: node scripts/generate-galaxy.js
 
       - name: Commit Generated Galaxy
