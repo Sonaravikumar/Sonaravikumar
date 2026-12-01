@@ -10314,19 +10314,19 @@
             <circle
                 cx="998.20"
                 cy="241.31"
-                r="1.65"
-                fill="#4c1d95"
-                opacity="0.62"
+                r="2.30"
+                fill="#8b5cf6"
+                opacity="0.70"
             >
-                <title>2026-12-01: 7 contributions</title>
+                <title>2026-12-01: 14 contributions</title>
             </circle>
         
                 <circle
                     cx="998.20"
                     cy="241.31"
-                    r="4.62"
-                    fill="#4c1d95"
-                    opacity="0.03"
+                    r="6.45"
+                    fill="#8b5cf6"
+                    opacity="0.05"
                 />
             
         </g>
@@ -10380,7 +10380,7 @@
             fill="#ffffff"
             text-anchor="end"
         >
-            1,449
+            1,456
         </text>
 
         <text
