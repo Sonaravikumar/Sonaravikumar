@@ -10368,19 +10368,19 @@
             <circle
                 cx="1019.37"
                 cy="246.37"
-                r="1.74"
-                fill="#4c1d95"
-                opacity="0.63"
+                r="2.58"
+                fill="#8b5cf6"
+                opacity="0.73"
             >
-                <title>2026-12-04: 8 contributions</title>
+                <title>2026-12-04: 17 contributions</title>
             </circle>
         
                 <circle
                     cx="1019.37"
                     cy="246.37"
-                    r="4.88"
-                    fill="#4c1d95"
-                    opacity="0.03"
+                    r="7.23"
+                    fill="#8b5cf6"
+                    opacity="0.06"
                 />
             
         </g>
@@ -10434,7 +10434,7 @@
             fill="#ffffff"
             text-anchor="end"
         >
-            1,495
+            1,504
         </text>
 
         <text
