@@ -3,7 +3,7 @@
 
   # Sona Pandi
 
-  **Backend & AI Developer** · Madurai, Tamil Nadu, India
+  **AI & Backend Developer** · Madurai, Tamil Nadu, India
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sonapandi-ravikumar)
   [![GitHub icon](https://img.shields.io/badge/-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sonaravikumar)
@@ -12,57 +12,110 @@
 
 ## 👋 About me
 
-Backend developer building scalable APIs and AI-integrated systems since January 2025. I work mostly with Node.js, Express.js, MongoDB and RabbitMQ, and I integrate third-party services such as OpenAI, WhatsApp Cloud API and Razorpay.
+AI & Backend Developer with 1+ year of experience building scalable backend systems, REST APIs, multi-model AI pipelines, and AI-powered applications.
+I specialize in Node.js, Express.js, MongoDB, asynchronous architectures, and AI integrations. My work includes integrating 14+ AI video models and 10+ AI image models, building custom Model Context Protocol (MCP) servers, experimenting with open-source Qwen LLMs, and developing media-generation pipelines.
 
-- Software Developer (Backend) at **Zevotria**
-- Interested in backend architecture, applied AI, asynchronous processing and scalable services
-- Currently contributing to **Kellygang.AI**, an AI movie creation platform
+- 💻 Software Developer – AI & Backend at Zevotria
+- 🤖 Working with LLMs, MCP servers, AI agents and multi-model generation pipelines
+- 🎬 Contributing to Kellygang.AI, an AI movie creation platform
+- 🚀 Building open-source AI media tools, including a Z-Depth Map Video Generator
+- ⚙️ Interested in backend architecture, agentic systems, automation and scalable AI infrastructure
 
 ## 🛠️ Tech stack
 
-**Backend:** Node.js · Express.js · JavaScript · TypeScript
+**Languages:** JavaScript (ES6+) · TypeScript (Basic) · Python
 
-**Data and queues:** MongoDB · PostgreSQL · Redis · RabbitMQ
+**Backend:** Node.js · Express.js · REST APIs · JWT · RBAC · Webhooks · Rate Limiting
 
-**Integrations:** OpenAI API · WhatsApp Cloud API · Razorpay · ElevenLabs
+**AI & Agentic Systems:** OpenAI API · Claude API · MCP · Qwen LLMs · AI Agents · Prompt Engineering · BytePlus Seedance 2.5 · ElevenLabs · Claid AI
 
-**Frontend and tools:** React · GrapesJS · HTML/CSS · Git · Postman · VS Code
+**AI & Media Pipelines:** ComfyUI · HDR Workflows · Latent Upscaling · FFmpeg · Depth Anything · PyTorch · DINOv2 · WebGPU · WebCodecs
+
+**Databases & Messaging:** MongoDB · PostgreSQL · Redis · RabbitMQ
+
+**Cloud & Storage:** AWS S3 · DigitalOcean Spaces
+
+**Frontend and tools:** React.js · Tailwind CSS · GrapesJS · Git · GitHub · Postman · VS Code · Vite
 
 [![Node.js](https://skillicons.dev/icons?i=nodejs,express,js,ts,mongodb,postgres,redis,rabbitmq,react,git,postman)](https://skillicons.dev)
 
-## 💼 What I do at work
+## 💼 What I do
 
-- Build and maintain REST APIs with Node.js, Express.js and MongoDB
-- Implement JWT authentication and role-based access control (RBAC) for protected APIs
-- Design rate-limited API architectures to protect services from abusive traffic
-- Build asynchronous workflows with RabbitMQ, including retry and failure handling
-- Process webhooks, send email notifications and run scheduled campaign automation
-- Integrate OpenAI, WhatsApp Cloud API and Razorpay
-- Investigate production issues and improve backend reliability and performance
+- Design and develop scalable REST APIs using Node.js, Express.js and MongoDB.
+- Implement JWT authentication, RBAC and rate-limited API architectures.
+- Integrate 14+ AI video models and 10+ AI image models into unified generation pipelines.
+- Build custom MCP servers connecting Claude with internal tools, databases and production workflows.
+- Experiment with open-source Qwen LLMs for cost-efficient script and scene generation.
+- Engineer ComfyUI workflows for HDR processing and latent upscaling.
+- Develop FFmpeg pipelines for video encoding, audio-video synchronization and clip stitching.
+- Implement asynchronous background processing using RabbitMQ and Redis.
+- Integrate Meta WhatsApp Cloud API, ElevenLabs and Razorpay.
+- Build AI-powered media tools using Python, FastAPI, PyTorch and WebGPU.
 
 ## 🚀 Experience
 
-### Software Developer, Backend · Zevotria
+### AI & Backend Developer · Zevotria
 
 **January 2025 – Present** · Madurai, Tamil Nadu
 
-- Developed and maintained REST APIs with Node.js, Express.js and MongoDB
-- Implemented authentication, authorization and RBAC
-- Designed rate-limited API architectures
-- Built asynchronous workflows with RabbitMQ
-- Integrated OpenAI, Meta WhatsApp Cloud API and Razorpay
-- Developed webhook processing, email notifications and scheduled campaign automation
-- Investigated production issues and improved backend reliability and performance
+- Developed scalable REST APIs using Node.js, Express.js and MongoDB with JWT authentication, RBAC and rate limiting.
+- Integrated 14 AI video models and 10 AI image models into unified multi-model generation pipelines.
+- Built custom MCP servers connecting Claude with internal databases, tools and autonomous production workflows.
+- Integrated open-source Qwen LLMs for cost-efficient script and scene generation.
+- Engineered ComfyUI workflows with latent HDR upscaling and FFmpeg media-processing pipelines.
+- Implemented RabbitMQ background jobs, Redis caching and HMAC-SHA256 webhook handling.
+- Integrated Meta WhatsApp Cloud API, ElevenLabs and Razorpay payment workflows.
+
+**Key Products:**
+
+**Kellygang.AI – AI Movie Creation Platform**
+
+- Developed backend orchestration for AI script, scene, storyboard, character, voice and video generation.
+- Integrated Claude MCP servers, Qwen LLMs, ComfyUI HDR workflows and FFmpeg.
+- Built a standalone Z-Depth Map Video Generator using Python FastAPI, PyTorch, React and WebGPU.
+
+**CareerPro – AI-Powered Career Management Platform**
+
+- Built AI-powered resume generation, LinkedIn optimization, interview preparation and job-tracking APIs.
+- Integrated OpenAI APIs, authentication, subscription management and usage tracking.
+
+**Inderact – WhatsApp Business Automation Platform**
+
+- Developed automated replies, campaign management and messaging workflows using Meta WhatsApp Cloud API.
+- Implemented RabbitMQ background processing and webhook-driven event automation.
+
+### Frontend Intern · Zevotria
+
+**August 2024 – December 2024** · Madurai, Tamil Nadu
+
+Implemented React.js fundamentals and developed reusable UI components.
+Assisted with debugging and feature enhancements.
 
 ### Frontend Intern · Lithi Info Tech
 
 **January 2024 – April 2024** · Madurai, Tamil Nadu
 
-- Practiced React.js fundamentals and built reusable UI components
-- Assisted with debugging and feature enhancements
+- Developed reusable UI components using React.js fundamentals.
+- Assisted with frontend debugging and feature enhancements.
 
 ## 📌 Featured projects
 
+### Z-Depth Map Video Generator – Dual Engine
+
+WebGPU · FastAPI · Python · PyTorch · React · Express.js
+- **Problem:** Generating depth maps for videos requires specialized AI models and processing workflows.
+- **Solution:** Built two implementations of Depth Anything image/video depth generation: an in-browser WebGPU Studio and a Python FastAPI + PyTorch Media Depth Studio.
+- **My role:** Developed depth-generation pipelines, WebGPU inference with WASM fallback, MP4 encoding using WebCodecs, backend orchestration APIs, frame-by-frame status polling and job cancellation.
+- **Stack:** Python · FastAPI · PyTorch · Depth Anything · WebGPU · WebCodecs · React · Node.js · Express.js · MongoDB · AWS S3
+  
+### Kellygang.AI: AI movie creation platform *(ongoing)*
+
+- **Scope:** AI-powered script generation, scene creation, storyboards, character management, voice generation and video production.
+- **Agentic AI Development:** Currently developing an Agentic AI system powered by Claude Sonnet 5.5 to orchestrate multi-step creative workflows, make context-aware decisions, invoke backend tools and automate movie production tasks.
+- **My role:** Backend orchestration, MCP server development, Qwen LLM integration, multi-model image and video generation, audio integrations and creative workflow automation.
+- **Stack:** Node.js · Express.js · Claude MCP · Qwen · ComfyUI · FFmpeg · Seedance · ElevenLabs
+- **Links:** [Live demo](https://kellygang.ai/)
+  
 ### CareerPro: AI-powered career management platform
 
 - **Problem:** Career tasks such as resumes, LinkedIn optimization, interview preparation and job tracking are scattered across separate tools.
@@ -80,21 +133,20 @@ Backend developer building scalable APIs and AI-integrated systems since January
 - **Stack:** WhatsApp Cloud API · RabbitMQ · Webhooks · Node.js
 - **Outcome:** Handles ~56 automated messages per day; campaign scheduling runs automatically without manual sending
 
-### Kellygang.AI: AI movie creation platform *(ongoing)*
-
-- **Scope:** Script generation, storyboards and asset management.
-- **My role:** Contributions to LLM, image, audio and video generation integrations and creative workflows.
-- **Links:** [Live demo](https://kellygang.ai/)
-
 ### Website Builder Platform
 
+- **Problem:** Creating and customizing websites often requires frontend development knowledge.
 - **Solution:** No-code website creation, editing and publishing.
+- **My role:** Developed the website builder using GrapesJS, reusable UI components and backend APIs.
 - **Stack:** React.js · GrapesJS · Node.js · Express.js · MongoDB
 - **Links:** [GitHub repository](https://github.com/Sonaravikumar/website) · [Live demo](https://website-builder-2026.netlify.app)
 
 ### AI Gen Studio: AI marketing content platform
 
+- **Problem:** Marketing content creation and post ideation involve repetitive manual tasks.
 - **Solution:** Backend APIs for AI-powered marketing content generation, post ideation and automation workflows.
+- **My role:** Backend API development and AI-agent workflows for multi-step content generation.
+- **Stack:** Node.js · Express.js · OpenAI API · AI Agents
 - **Links:** [API demo](https://aigenstudio-server.onrender.com/) · [GitHub repository](https://github.com/Sonaravikumar/aigenstudio_server)
 
 ## 🎓 Education
