@@ -10560,13 +10560,21 @@
             <circle
                 cx="960.88"
                 cy="220.32"
-                r="0.60"
-                fill="#35405e"
-                opacity="0.35"
+                r="1.74"
+                fill="#4c1d95"
+                opacity="0.63"
             >
-                <title>2026-12-16: 0 contributions</title>
+                <title>2026-12-16: 8 contributions</title>
             </circle>
         
+                <circle
+                    cx="960.88"
+                    cy="220.32"
+                    r="4.88"
+                    fill="#4c1d95"
+                    opacity="0.03"
+                />
+            
         </g>
 
         <!-- Central galaxy core -->
@@ -10618,7 +10626,7 @@
             fill="#ffffff"
             text-anchor="end"
         >
-            1,569
+            1,577
         </text>
 
         <text
