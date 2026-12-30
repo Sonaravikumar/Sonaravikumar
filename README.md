@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/sona-animated-banner.gif" alt="Sona Pandi profile banner" width="100%" />
+  <img src="assets/Neon%20Sona%20Pandi%20Robot%20Banner%20Grid%20(0.5x).gif" alt="Sona Pandi profile banner" width="100%" />
 
   <h1>Sona Pandi</h1>
 
@@ -26,7 +26,7 @@
     </a>
   </p>
 
-  <img src="assets/sparkle-divider.gif" alt="divider" width="100%" />
+  <img src="assets/section-divider.svg" alt="divider" width="100%" />
 </div>
 
 ## 👋 Professional Summary
@@ -39,8 +39,6 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 | 🤖 **AI & Agentic Systems** | Custom Claude MCP servers, Qwen LLMs, 14+ AI video & 10+ AI image models |
 | 🎬 **Media & VFX Pipelines** | ComfyUI HDR workflows, FFmpeg, PyTorch Depth Anything, Electron + WebGPU studios |
 | ⚙️ **Backend Architecture** | Event-driven systems, RabbitMQ queues, Redis caching, JWT/RBAC & webhooks |
-
----
 
 ## 🛠️ Technical Skills
 
@@ -61,8 +59,6 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 | **Databases, Queues & Cloud** | `MongoDB` · `PostgreSQL` · `Redis` · `RabbitMQ` · `AWS S3` · `DigitalOcean Spaces` |
 | **Frontend & Tools** | `React.js` · `Tailwind CSS` · `GrapesJS` · `Git` · `GitHub` · `Postman` · `VS Code` · `Render` · `Netlify` |
 | **Desktop, Packaging & CI/CD** | `Electron` · `electron-builder` · `PyInstaller` · `GitHub Actions (Windows & macOS CI/CD)` · `aiohttp` · `Multer` |
-
----
 
 ## 💼 What I Do
 
@@ -101,8 +97,6 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
   </tr>
 </table>
 
----
-
 ## 🚀 Professional Experience
 
 ### **Software Developer - AI & Backend Developer** · Zevotria
@@ -138,8 +132,6 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 `Jan 2024 – Apr 2024` · Madurai, Tamil Nadu
 - Implemented React.js fundamentals and built reusable UI components.
 
----
-
 ## 📌 Personal Projects
 
 ### 1. Z-Depth Map Video Generator — Dual Engine (WebGPU & FastAPI)
@@ -148,8 +140,6 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 - Built two implementations of Depth Anything image/video depth generation: an in-browser **WebGPU Studio** (`@huggingface/transformers`, `Xenova/depth-anything-small-hf`, WASM fallback) encoding MP4s via **WebCodecs** (`VideoEncoder`) and `mp4-muxer`, and a full-stack **Media Depth Studio** powered by **Python FastAPI + PyTorch** (`vits`, `vitb`, `vitl` on CUDA/CPU).
 - Engineered an **Express.js** orchestration API (`/api/depth/generate`, live frame-by-frame status polling, job cancellation) with JWT auth, MongoDB (`DepthVideo` & `DepthImage` schemas), AWS S3, and a React + Vite synced side-by-side preview UI.
 - **Tech Stack:** `Python` `FastAPI` `PyTorch` `Depth Anything` `WebGPU` `WebCodecs` `mp4-muxer` `React` `Express.js` `MongoDB` `AWS S3`
-
----
 
 ### 2. VFX Studio — Cross-Platform AI Color Grading & Video Studio
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sonaravikumar/movie-color-grade)
@@ -160,8 +150,6 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 - Packaged self-contained Windows (`.exe`) and macOS (`.dmg`) installers using **PyInstaller**, **electron-builder**, and **GitHub Actions CI/CD** with automated tag-based releases.
 - **Tech Stack:** `Electron` `Node.js` `Express.js` `Python` `aiohttp` `PyTorch` `onnxruntime` `OpenCV` `PyInstaller` `electron-builder` `GitHub Actions`
 
----
-
 ### 3. Voice Prompt Studio — Zero-AI Voice-to-Transcript App
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sonaravikumar/voice_text)
 
@@ -169,8 +157,6 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 
 - Implemented simple user login, recorded transcript/prompt history management, one-click clipboard copy, and an HTTPS-ready dev server (`@vitejs/plugin-basic-ssl`) for out-of-the-box microphone permissions.
 - **Tech Stack:** `React 19` `TypeScript` `Vite 6` `Web Speech API` `@vitejs/plugin-basic-ssl`
-
----
 
 ### 4. Website Builder Platform — Full Stack Web Application
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sonaravikumar/website)
@@ -181,8 +167,6 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 - Built a no-code website builder using **React.js**, **GrapesJS**, **Node.js**, **Express.js**, and **MongoDB** with website creation, editing, and publishing workflows.
 - **Tech Stack:** `React.js` `GrapesJS` `Node.js` `Express.js` `MongoDB`
 
----
-
 ### 5. AI Gen Studio — AI Marketing Content Platform
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sonaravikumar/aigenstudio_server)
 [![API Demo](https://img.shields.io/badge/API%20Demo-Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://aigenstudio-server.onrender.com/)
@@ -192,52 +176,21 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 - Developed backend APIs using **Node.js** and **Express.js**, implementing AI-agent workflows to coordinate multi-step content generation tasks.
 - **Tech Stack:** `Node.js` `Express.js` `OpenAI API` `AI Agents`
 
----
+## 🎓 Education
 
-## 🎓 Education & Certifications
+| Qualification | Institution | Year | Result |
+| :--- | :--- | :---: | :---: |
+| **M.Sc. Computer Science** | Thiagarajar College of Arts and Science | 2024 | **8.6 CGPA** |
+| **B.Sc. Information Technology** | Nadar Mahajana Sangam S. Vellaichamy Nadar College | 2022 | **8.3 CGPA** |
 
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <h3>Education</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Qualification</th>
-            <th>Institution</th>
-            <th align="right">Year</th>
-            <th align="right">Result</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>M.Sc. Computer Science</strong></td>
-            <td>Thiagarajar College of Arts and Science</td>
-            <td align="right">2024</td>
-            <td align="right"><strong>8.6 CGPA</strong></td>
-          </tr>
-          <tr>
-            <td><strong>B.Sc. Information Technology</strong></td>
-            <td>Nadar Mahajana Sangam S. Vellaichamy Nadar College</td>
-            <td align="right">2022</td>
-            <td align="right"><strong>8.3 CGPA</strong></td>
-          </tr>
-        </tbody>
-      </table>
-    </td>
-    <td width="45%" valign="top">
-      <h3>Certifications</h3>
-      <ul>
-        <li><strong>Getting Started with NodeJS</strong> — Simplilearn SkillUp <em>(June 2025)</em></li>
-        <li><strong>Introduction to Express JS</strong> — Simplilearn SkillUp <em>(June 2025)</em></li>
-        <li><strong>AI For India 2.0</strong> — GUVI <em>(August 2023)</em></li>
-        <li><strong>HTML Training</strong> — Spoken Tutorial Project, IIT Bombay <em>(June 2021)</em></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+## 📜 Certifications
 
----
+| Certification | Provider | Date |
+| :--- | :--- | :---: |
+| **Getting Started with NodeJS** | Simplilearn SkillUp | June 2025 |
+| **Introduction to Express JS** | Simplilearn SkillUp | June 2025 |
+| **AI For India 2.0** | GUVI | August 2023 |
+| **HTML Training** | Spoken Tutorial Project, IIT Bombay | June 2021 |
 
 ## 📈 GitHub Activity
 
@@ -255,10 +208,8 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
   </a>
 </div>
 
----
-
 <div align="center">
-  <img src="assets/sparkle-divider.gif" alt="divider" width="100%" />
+  <img src="assets/section-divider.svg" alt="divider" width="100%" />
 
   <h2>🤝 Let's Connect</h2>
 

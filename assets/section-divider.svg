@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" fill="none">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#e879f9" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#e879f9" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-100%" width="120%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="40" y="11" width="1120" height="2" rx="1" fill="url(#lineGrad)" opacity="0.9"/>
+
+  <g filter="url(#glow)">
+    <path d="M600 3 L603 10.5 L610.5 12 L603 13.5 L600 21 L597 13.5 L589.5 12 L597 10.5 Z" fill="#e879f9"/>
+    <circle cx="600" cy="12" r="2" fill="#ffffff"/>
+    <circle cx="420" cy="12" r="1.8" fill="#38bdf8" opacity="0.8"/>
+    <circle cx="780" cy="12" r="1.8" fill="#e879f9" opacity="0.8"/>
+  </g>
+</svg>
