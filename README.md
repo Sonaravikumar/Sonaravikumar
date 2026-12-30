@@ -40,6 +40,10 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 | 🎬 **Media & VFX Pipelines** | ComfyUI HDR workflows, FFmpeg, PyTorch Depth Anything, Electron + WebGPU studios |
 | ⚙️ **Backend Architecture** | Event-driven systems, RabbitMQ queues, Redis caching, JWT/RBAC & webhooks |
 
+<p align="center">
+  <img src="assets/section-divider.svg" alt="divider" width="100%" />
+</p>
+
 ### 🛠️ Technical Skills
 
 <div align="center">
@@ -59,6 +63,10 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 | **Databases, Queues & Cloud** | `MongoDB` · `PostgreSQL` · `Redis` · `RabbitMQ` · `AWS S3` · `DigitalOcean Spaces` |
 | **Frontend & Tools** | `React.js` · `Tailwind CSS` · `GrapesJS` · `Git` · `GitHub` · `Postman` · `VS Code` · `Render` · `Netlify` |
 | **Desktop, Packaging & CI/CD** | `Electron` · `electron-builder` · `PyInstaller` · `GitHub Actions (Windows & macOS CI/CD)` · `aiohttp` · `Multer` |
+
+<p align="center">
+  <img src="assets/section-divider.svg" alt="divider" width="100%" />
+</p>
 
 ### 💼 What I Do
 
@@ -97,6 +105,10 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
   </tr>
 </table>
 
+<p align="center">
+  <img src="assets/section-divider.svg" alt="divider" width="100%" />
+</p>
+
 ### 🚀 Professional Experience
 
 #### **Software Developer - AI & Backend Developer** · Zevotria
@@ -131,6 +143,10 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 #### **Frontend Intern** · Lithi Info Tech
 `Jan 2024 – Apr 2024` · Madurai, Tamil Nadu
 - Implemented React.js fundamentals and built reusable UI components.
+
+<p align="center">
+  <img src="assets/section-divider.svg" alt="divider" width="100%" />
+</p>
 
 ### 📌 Personal Projects
 
@@ -176,12 +192,20 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 - Developed backend APIs using **Node.js** and **Express.js**, implementing AI-agent workflows to coordinate multi-step content generation tasks.
 - **Tech Stack:** `Node.js` `Express.js` `OpenAI API` `AI Agents`
 
+<p align="center">
+  <img src="assets/section-divider.svg" alt="divider" width="100%" />
+</p>
+
 ### 🎓 Education
 
 | Qualification | Institution | Year | Result |
 | :--- | :--- | :---: | :---: |
 | **M.Sc. Computer Science** | Thiagarajar College of Arts and Science | 2024 | **8.6 CGPA** |
 | **B.Sc. Information Technology** | Nadar Mahajana Sangam S. Vellaichamy Nadar College | 2022 | **8.3 CGPA** |
+
+<p align="center">
+  <img src="assets/section-divider.svg" alt="divider" width="100%" />
+</p>
 
 ### 📜 Certifications
 
@@ -191,6 +215,10 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 | **Introduction to Express JS** | Simplilearn SkillUp | June 2025 |
 | **AI For India 2.0** | GUVI | August 2023 |
 | **HTML Training** | Spoken Tutorial Project, IIT Bombay | June 2021 |
+
+<p align="center">
+  <img src="assets/section-divider.svg" alt="divider" width="100%" />
+</p>
 
 ### 📈 GitHub Activity
 
