@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/Neon%20Sona%20Pandi%20Robot%20Banner%20Grid%20(0.5x).gif" alt="Sona Pandi profile banner" width="100%" />
 
-  <h1>Sona Pandi</h1>
+  <h3>Sona Pandi</h3>
 
   <p>
     <strong>AI &amp; Backend Developer</strong> &nbsp;·&nbsp; Madurai, Tamil Nadu, India
@@ -29,7 +29,7 @@
   <img src="assets/section-divider.svg" alt="divider" width="100%" />
 </div>
 
-## 👋 Professional Summary
+### 👋 Professional Summary
 
 AI & Backend Developer with **1+ year of experience** designing and developing scalable backend systems, RESTful APIs, multi-model AI pipelines, and high-throughput media platforms. Experienced in **Node.js**, **Express.js**, **MongoDB**, **PostgreSQL**, **Redis**, **RabbitMQ**, **AWS S3**, and **FFmpeg**. Skilled in integrating **14+ AI video models**, **10+ AI image models**, open-source LLMs (**Qwen**), **ComfyUI HDR workflows**, **Z-Depth Map Video Generation** (Python FastAPI, PyTorch), and custom **Model Context Protocol (MCP)** servers with Claude, alongside browser-based **WebGPU / WebCodecs** media tools.
 
@@ -40,7 +40,7 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 | 🎬 **Media & VFX Pipelines** | ComfyUI HDR workflows, FFmpeg, PyTorch Depth Anything, Electron + WebGPU studios |
 | ⚙️ **Backend Architecture** | Event-driven systems, RabbitMQ queues, Redis caching, JWT/RBAC & webhooks |
 
-## 🛠️ Technical Skills
+### 🛠️ Technical Skills
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -60,7 +60,7 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 | **Frontend & Tools** | `React.js` · `Tailwind CSS` · `GrapesJS` · `Git` · `GitHub` · `Postman` · `VS Code` · `Render` · `Netlify` |
 | **Desktop, Packaging & CI/CD** | `Electron` · `electron-builder` · `PyInstaller` · `GitHub Actions (Windows & macOS CI/CD)` · `aiohttp` · `Multer` |
 
-## 💼 What I Do
+### 💼 What I Do
 
 <table>
   <tr>
@@ -97,9 +97,9 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
   </tr>
 </table>
 
-## 🚀 Professional Experience
+### 🚀 Professional Experience
 
-### **Software Developer - AI & Backend Developer** · Zevotria
+#### **Software Developer - AI & Backend Developer** · Zevotria
 `Jan 2025 – Present` · Madurai, Tamil Nadu
 
 - Developed and maintained scalable REST APIs using **Node.js**, **Express.js**, and **MongoDB** with JWT authentication, role-based access control (RBAC), and rate-limited architectures.
@@ -124,24 +124,24 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 
 </details>
 
-### **Software Developer - Frontend Intern** · Zevotria
+#### **Software Developer - Frontend Intern** · Zevotria
 `Aug 2024 – Dec 2024` · Madurai, Tamil Nadu
 - Implemented React.js fundamentals and built reusable UI components; assisted in debugging and feature enhancement.
 
-### **Frontend Intern** · Lithi Info Tech
+#### **Frontend Intern** · Lithi Info Tech
 `Jan 2024 – Apr 2024` · Madurai, Tamil Nadu
 - Implemented React.js fundamentals and built reusable UI components.
 
-## 📌 Personal Projects
+### 📌 Personal Projects
 
-### 1. Z-Depth Map Video Generator — Dual Engine (WebGPU & FastAPI)
+#### 1. Z-Depth Map Video Generator — Dual Engine (WebGPU & FastAPI)
 > Dual-engine Depth Anything image and video depth-map generation: an in-browser **WebGPU Studio** and a full-stack **Python FastAPI + PyTorch Media Depth Studio**.
 
 - Built two implementations of Depth Anything image/video depth generation: an in-browser **WebGPU Studio** (`@huggingface/transformers`, `Xenova/depth-anything-small-hf`, WASM fallback) encoding MP4s via **WebCodecs** (`VideoEncoder`) and `mp4-muxer`, and a full-stack **Media Depth Studio** powered by **Python FastAPI + PyTorch** (`vits`, `vitb`, `vitl` on CUDA/CPU).
 - Engineered an **Express.js** orchestration API (`/api/depth/generate`, live frame-by-frame status polling, job cancellation) with JWT auth, MongoDB (`DepthVideo` & `DepthImage` schemas), AWS S3, and a React + Vite synced side-by-side preview UI.
 - **Tech Stack:** `Python` `FastAPI` `PyTorch` `Depth Anything` `WebGPU` `WebCodecs` `mp4-muxer` `React` `Express.js` `MongoDB` `AWS S3`
 
-### 2. VFX Studio — Cross-Platform AI Color Grading & Video Studio
+#### 2. VFX Studio — Cross-Platform AI Color Grading & Video Studio
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sonaravikumar/movie-color-grade)
 
 > Standalone **Electron + Node.js/Express.js + Python (aiohttp)** desktop and web studio for linear-light SDR → HDR (`.HDR` export), cinematic Color Grading, per-layer Subject/Backdrop Lighting, 4K Upscaling, and synced split-screen Before / After preview — with zero cloud API costs.
@@ -150,7 +150,7 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 - Packaged self-contained Windows (`.exe`) and macOS (`.dmg`) installers using **PyInstaller**, **electron-builder**, and **GitHub Actions CI/CD** with automated tag-based releases.
 - **Tech Stack:** `Electron` `Node.js` `Express.js` `Python` `aiohttp` `PyTorch` `onnxruntime` `OpenCV` `PyInstaller` `electron-builder` `GitHub Actions`
 
-### 3. Voice Prompt Studio — Zero-AI Voice-to-Transcript App
+#### 3. Voice Prompt Studio — Zero-AI Voice-to-Transcript App
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sonaravikumar/voice_text)
 
 > Zero-API-cost, ChatGPT-style voice-to-text prompt studio using **React 19**, **TypeScript**, **Vite 6**, and the browser's built-in **Web Speech API** (`SpeechRecognition` / `webkitSpeechRecognition`) with continuous live interim transcript streaming — completely without AI models.
@@ -158,7 +158,7 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 - Implemented simple user login, recorded transcript/prompt history management, one-click clipboard copy, and an HTTPS-ready dev server (`@vitejs/plugin-basic-ssl`) for out-of-the-box microphone permissions.
 - **Tech Stack:** `React 19` `TypeScript` `Vite 6` `Web Speech API` `@vitejs/plugin-basic-ssl`
 
-### 4. Website Builder Platform — Full Stack Web Application
+#### 4. Website Builder Platform — Full Stack Web Application
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sonaravikumar/website)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://website-builder-2026.netlify.app)
 
@@ -167,7 +167,7 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 - Built a no-code website builder using **React.js**, **GrapesJS**, **Node.js**, **Express.js**, and **MongoDB** with website creation, editing, and publishing workflows.
 - **Tech Stack:** `React.js` `GrapesJS` `Node.js` `Express.js` `MongoDB`
 
-### 5. AI Gen Studio — AI Marketing Content Platform
+#### 5. AI Gen Studio — AI Marketing Content Platform
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sonaravikumar/aigenstudio_server)
 [![API Demo](https://img.shields.io/badge/API%20Demo-Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://aigenstudio-server.onrender.com/)
 
@@ -176,14 +176,14 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 - Developed backend APIs using **Node.js** and **Express.js**, implementing AI-agent workflows to coordinate multi-step content generation tasks.
 - **Tech Stack:** `Node.js` `Express.js` `OpenAI API` `AI Agents`
 
-## 🎓 Education
+### 🎓 Education
 
 | Qualification | Institution | Year | Result |
 | :--- | :--- | :---: | :---: |
 | **M.Sc. Computer Science** | Thiagarajar College of Arts and Science | 2024 | **8.6 CGPA** |
 | **B.Sc. Information Technology** | Nadar Mahajana Sangam S. Vellaichamy Nadar College | 2022 | **8.3 CGPA** |
 
-## 📜 Certifications
+### 📜 Certifications
 
 | Certification | Provider | Date |
 | :--- | :--- | :---: |
@@ -192,7 +192,7 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 | **AI For India 2.0** | GUVI | August 2023 |
 | **HTML Training** | Spoken Tutorial Project, IIT Bombay | June 2021 |
 
-## 📈 GitHub Activity
+### 📈 GitHub Activity
 
 <div align="center">
   <img
@@ -211,7 +211,7 @@ AI & Backend Developer with **1+ year of experience** designing and developing s
 <div align="center">
   <img src="assets/section-divider.svg" alt="divider" width="100%" />
 
-  <h2>🤝 Let's Connect</h2>
+  <h3>🤝 Let's Connect</h3>
 
   <p>Open to <strong>backend engineering</strong>, <strong>platform engineering</strong>, and <strong>applied AI</strong> opportunities.</p>
 
