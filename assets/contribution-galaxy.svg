@@ -3148,23 +3148,39 @@
             <circle
                 cx="474.02"
                 cy="225.64"
-                r="0.60"
-                fill="#35405e"
-                opacity="0.35"
+                r="1.09"
+                fill="#253c83"
+                opacity="0.56"
             >
-                <title>2025-07-04: 0 contributions</title>
+                <title>2025-07-04: 1 contributions</title>
             </circle>
         
+                <circle
+                    cx="474.02"
+                    cy="225.64"
+                    r="3.06"
+                    fill="#253c83"
+                    opacity="0.00"
+                />
+            
             <circle
                 cx="476.23"
                 cy="203.82"
-                r="0.60"
-                fill="#35405e"
-                opacity="0.35"
+                r="1.09"
+                fill="#253c83"
+                opacity="0.56"
             >
-                <title>2025-07-05: 0 contributions</title>
+                <title>2025-07-05: 1 contributions</title>
             </circle>
         
+                <circle
+                    cx="476.23"
+                    cy="203.82"
+                    r="3.06"
+                    fill="#253c83"
+                    opacity="0.00"
+                />
+            
             <circle
                 cx="488.01"
                 cy="213.61"
@@ -3188,13 +3204,21 @@
             <circle
                 cx="483.57"
                 cy="224.40"
-                r="0.60"
-                fill="#35405e"
-                opacity="0.35"
+                r="1.47"
+                fill="#253c83"
+                opacity="0.60"
             >
-                <title>2025-07-08: 0 contributions</title>
+                <title>2025-07-08: 5 contributions</title>
             </circle>
         
+                <circle
+                    cx="483.57"
+                    cy="224.40"
+                    r="4.10"
+                    fill="#253c83"
+                    opacity="0.02"
+                />
+            
             <circle
                 cx="492.19"
                 cy="200.51"
@@ -3474,55 +3498,55 @@
             <circle
                 cx="728.38"
                 cy="188.85"
-                r="1.09"
+                r="1.19"
                 fill="#253c83"
-                opacity="0.56"
+                opacity="0.57"
             >
-                <title>2025-08-04: 1 contributions</title>
+                <title>2025-08-04: 2 contributions</title>
             </circle>
         
                 <circle
                     cx="728.38"
                     cy="188.85"
-                    r="3.06"
+                    r="3.32"
                     fill="#253c83"
-                    opacity="0.00"
+                    opacity="0.01"
                 />
             
             <circle
                 cx="749.82"
                 cy="227.06"
-                r="1.09"
+                r="1.47"
                 fill="#253c83"
-                opacity="0.56"
+                opacity="0.60"
             >
-                <title>2025-08-05: 1 contributions</title>
+                <title>2025-08-05: 5 contributions</title>
             </circle>
         
                 <circle
                     cx="749.82"
                     cy="227.06"
-                    r="3.06"
+                    r="4.10"
                     fill="#253c83"
-                    opacity="0.00"
+                    opacity="0.02"
                 />
             
             <circle
                 cx="749.37"
                 cy="224.74"
-                r="1.09"
+                r="1.19"
                 fill="#253c83"
-                opacity="0.56"
+                opacity="0.57"
             >
-                <title>2025-08-06: 1 contributions</title>
+                <title>2025-08-06: 2 contributions</title>
             </circle>
         
                 <circle
                     cx="749.37"
                     cy="224.74"
-                    r="3.06"
+                    r="3.32"
                     fill="#253c83"
-                    opacity="0.00"
+                    opacity="0.01"
                 />
             
             <circle
@@ -3548,13 +3572,21 @@
             <circle
                 cx="756.67"
                 cy="275.91"
-                r="0.60"
-                fill="#35405e"
-                opacity="0.35"
+                r="1.93"
+                fill="#3478ed"
+                opacity="0.65"
             >
-                <title>2025-08-09: 0 contributions</title>
+                <title>2025-08-09: 10 contributions</title>
             </circle>
         
+                <circle
+                    cx="756.67"
+                    cy="275.91"
+                    r="5.40"
+                    fill="#3478ed"
+                    opacity="0.04"
+                />
+            
             <circle
                 cx="742.64"
                 cy="216.39"
@@ -3694,13 +3726,21 @@
             <circle
                 cx="665.39"
                 cy="253.63"
-                r="0.60"
-                fill="#35405e"
-                opacity="0.35"
+                r="1.09"
+                fill="#253c83"
+                opacity="0.56"
             >
-                <title>2025-08-22: 0 contributions</title>
+                <title>2025-08-22: 1 contributions</title>
             </circle>
         
+                <circle
+                    cx="665.39"
+                    cy="253.63"
+                    r="3.06"
+                    fill="#253c83"
+                    opacity="0.00"
+                />
+            
             <circle
                 cx="618.66"
                 cy="304.77"
@@ -3742,29 +3782,37 @@
             <circle
                 cx="571.39"
                 cy="288.67"
-                r="0.60"
-                fill="#35405e"
-                opacity="0.35"
+                r="1.65"
+                fill="#253c83"
+                opacity="0.62"
             >
-                <title>2025-08-26: 0 contributions</title>
+                <title>2025-08-26: 7 contributions</title>
             </circle>
         
+                <circle
+                    cx="571.39"
+                    cy="288.67"
+                    r="4.62"
+                    fill="#253c83"
+                    opacity="0.03"
+                />
+            
             <circle
                 cx="592.82"
                 cy="261.32"
-                r="1.56"
+                r="1.65"
                 fill="#253c83"
-                opacity="0.61"
+                opacity="0.62"
             >
-                <title>2025-08-27: 6 contributions</title>
+                <title>2025-08-27: 7 contributions</title>
             </circle>
         
                 <circle
                     cx="592.82"
                     cy="261.32"
-                    r="4.36"
+                    r="4.62"
                     fill="#253c83"
-                    opacity="0.02"
+                    opacity="0.03"
                 />
             
             <circle
@@ -3838,23 +3886,39 @@
             <circle
                 cx="495.86"
                 cy="308.65"
-                r="0.60"
-                fill="#35405e"
-                opacity="0.35"
+                r="1.09"
+                fill="#253c83"
+                opacity="0.56"
             >
-                <title>2025-09-03: 0 contributions</title>
+                <title>2025-09-03: 1 contributions</title>
             </circle>
         
+                <circle
+                    cx="495.86"
+                    cy="308.65"
+                    r="3.06"
+                    fill="#253c83"
+                    opacity="0.00"
+                />
+            
             <circle
                 cx="484.44"
                 cy="302.46"
-                r="0.60"
-                fill="#35405e"
-                opacity="0.35"
+                r="1.09"
+                fill="#253c83"
+                opacity="0.56"
             >
-                <title>2025-09-04: 0 contributions</title>
+                <title>2025-09-04: 1 contributions</title>
             </circle>
         
+                <circle
+                    cx="484.44"
+                    cy="302.46"
+                    r="3.06"
+                    fill="#253c83"
+                    opacity="0.00"
+                />
+            
             <circle
                 cx="466.07"
                 cy="268.80"
@@ -10678,73 +10742,73 @@
             <circle
                 cx="948.60"
                 cy="174.76"
-                r="1.37"
-                fill="#4c1d95"
-                opacity="0.59"
+                r="2.40"
+                fill="#8b5cf6"
+                opacity="0.71"
             >
-                <title>2026-12-23: 4 contributions</title>
+                <title>2026-12-23: 15 contributions</title>
             </circle>
         
                 <circle
                     cx="948.60"
                     cy="174.76"
-                    r="3.84"
-                    fill="#4c1d95"
-                    opacity="0.01"
+                    r="6.71"
+                    fill="#8b5cf6"
+                    opacity="0.06"
                 />
             
             <circle
                 cx="969.26"
                 cy="184.24"
-                r="1.47"
+                r="1.65"
                 fill="#4c1d95"
-                opacity="0.60"
+                opacity="0.62"
             >
-                <title>2026-12-24: 5 contributions</title>
+                <title>2026-12-24: 7 contributions</title>
             </circle>
         
                 <circle
                     cx="969.26"
                     cy="184.24"
-                    r="4.10"
+                    r="4.62"
                     fill="#4c1d95"
-                    opacity="0.02"
+                    opacity="0.03"
                 />
             
             <circle
                 cx="894.76"
                 cy="132.73"
-                r="1.09"
+                r="1.19"
                 fill="#4c1d95"
-                opacity="0.56"
+                opacity="0.57"
             >
-                <title>2026-12-25: 1 contributions</title>
+                <title>2026-12-25: 2 contributions</title>
             </circle>
         
                 <circle
                     cx="894.76"
                     cy="132.73"
-                    r="3.06"
+                    r="3.32"
                     fill="#4c1d95"
-                    opacity="0.00"
+                    opacity="0.01"
                 />
             
             <circle
                 cx="973.94"
                 cy="183.81"
-                r="1.37"
+                r="1.56"
                 fill="#4c1d95"
-                opacity="0.59"
+                opacity="0.61"
             >
-                <title>2026-12-26: 4 contributions</title>
+                <title>2026-12-26: 6 contributions</title>
             </circle>
         
                 <circle
                     cx="973.94"
                     cy="183.81"
-                    r="3.84"
+                    r="4.36"
                     fill="#4c1d95"
-                    opacity="0.01"
+                    opacity="0.02"
                 />
             
             <circle
@@ -10778,31 +10842,39 @@
             <circle
                 cx="970.58"
                 cy="193.82"
-                r="1.65"
-                fill="#4c1d95"
-                opacity="0.62"
+                r="1.84"
+                fill="#8b5cf6"
+                opacity="0.64"
             >
-                <title>2026-12-29: 7 contributions</title>
+                <title>2026-12-29: 9 contributions</title>
             </circle>
         
                 <circle
                     cx="970.58"
                     cy="193.82"
-                    r="4.62"
-                    fill="#4c1d95"
+                    r="5.14"
+                    fill="#8b5cf6"
                     opacity="0.03"
                 />
             
             <circle
                 cx="982.71"
                 cy="226.30"
-                r="0.60"
-                fill="#35405e"
-                opacity="0.35"
+                r="1.19"
+                fill="#4c1d95"
+                opacity="0.57"
             >
-                <title>2026-12-30: 0 contributions</title>
+                <title>2026-12-30: 2 contributions</title>
             </circle>
         
+                <circle
+                    cx="982.71"
+                    cy="226.30"
+                    r="3.32"
+                    fill="#4c1d95"
+                    opacity="0.01"
+                />
+            
         </g>
 
         <!-- Central galaxy core -->
@@ -10854,7 +10926,7 @@
             fill="#ffffff"
             text-anchor="end"
         >
-            1,651
+            1,705
         </text>
 
         <text
